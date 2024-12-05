@@ -121,6 +121,18 @@ Este roadmap describe las actividades planificadas para el desarrollo del proyec
 **Responsable:** Gerly Daniel Arteaga Bernal.
 
 ---
+| **Fecha de inicio** | **Fecha final** | **Descripción de actividades**                                                                                      | **Entregables**                                                                                      | **Responsable**                     |
+|----------------------|-----------------|---------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|--------------------------------------|
+| 26/09/2024          | 03/10/2024      | 1.1 Creación del *System Request*<br>1.2 Redacción del análisis competitivo                                         | *System Request*<br>Análisis competitivo                                                            | Gerly Daniel Arteaga Bernal          |
+| 03/10/2024          | 10/10/2024      | 2.1 Realización del diagrama de actividad<br>2.3 Realización del modelo entidad-relación<br>2.4 Historias de usuario | Diagrama de arquitectura de sistema<br>Modelo entidad-relación<br>Diagrama de actividad             | Gerly Daniel Arteaga Bernal          |
+| 10/10/2024          | 17/10/2024      | 3.1 Diseño y análisis del prototipo de alta fidelidad                                                              | Enlace de Figma                                                                                     | Gerly Daniel Arteaga Bernal          |
+| 17/10/2024          | 24/10/2024      | 4.1 Capacitación del personal en el uso del lenguaje C#                                                            | Pruebas de finalización de curso                                                                     | Gerly Daniel Arteaga Bernal          |
+| 24/10/2024          | 31/10/2024      | 5.1 Desarrollo de la página principal                                                                              | Repositorio en GitHub con la página HTML estilizada con CSS                                          | Gerly Daniel Arteaga Bernal          |
+| 31/10/2024          | 07/11/2024      | 6.1 Implementación de la lógica del cálculo de la huella de carbono                                                | Repositorio en GitHub actualizado con el código de la lógica de cálculo de la calculadora           | Gerly Daniel Arteaga Bernal          |
+| 07/11/2024          | 14/11/2024      | 7.1 Aplicación de estilos visuales a la calculadora de huella de carbono                                           | Repositorio en GitHub actualizado con las mejoras visuales aplicadas                                | Gerly Daniel Arteaga Bernal          |
+| 14/11/2024          | 21/11/2024      | 8.1 Sección de compensación de huella de carbono                                                                   | Repositorio en GitHub actualizado con integración de ONG a favor del cambio climático<br>Plan de pruebas | Gerly Daniel Arteaga Bernal          |
+| 21/11/2024          | 28/11/2024      | 9.1 Despliegue                                                                                                     | Página web final desplegada en un hosting                                                           | Gerly Daniel Arteaga Bernal          |
+
 
 ## **Notas**
 Este roadmap puede ajustarse en función de nuevas necesidades o prioridades durante el desarrollo del proyecto.
