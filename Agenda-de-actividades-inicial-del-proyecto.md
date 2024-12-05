@@ -11,11 +11,11 @@ Este roadmap describe las actividades planificadas para el desarrollo del proyec
 **Fechas:** 26/09/2024 - 03/10/2024  
 **Actividades:**
 - 1.1 Creación del *System Request*.
-- 1.2 Redacción del análisis competitivo.
+- 1.2 Redacción del Acta constitutiva.
 
 **Entregables:**
 - Documento *System Request*.
-- Análisis competitivo.
+- Acta constitutiva.
 
 **Responsable:** Gerly Daniel Arteaga Bernal.
 
@@ -25,12 +25,10 @@ Este roadmap describe las actividades planificadas para el desarrollo del proyec
 **Fechas:** 03/10/2024 - 10/10/2024  
 **Actividades:**
 - 2.1 Realización del diagrama de actividad.
-- 2.3 Realización del modelo entidad-relación.
-- 2.4 Creación de historias de usuario.
+- 2.2 Creación de historias de usuario.
 
 **Entregables:**
 - Diagrama de arquitectura del sistema.
-- Modelo entidad-relación.
 - Diagrama de actividad.
 
 **Responsable:** Gerly Daniel Arteaga Bernal.
@@ -52,7 +50,7 @@ Este roadmap describe las actividades planificadas para el desarrollo del proyec
 ### **Fase 4: Capacitación**
 **Fechas:** 17/10/2024 - 24/10/2024  
 **Actividades:**
-- 4.1 Capacitación del personal en el uso del lenguaje C#.
+- 4.1 Capacitación del personal en el uso del lenguaje JS.
 
 **Entregables:**
 - Pruebas de finalización de curso.
@@ -123,10 +121,10 @@ Este roadmap describe las actividades planificadas para el desarrollo del proyec
 ---
 | **Fecha de inicio** | **Fecha final** | **Descripción de actividades**                                                                                      | **Entregables**                                                                                      | **Responsable**                     |
 |----------------------|-----------------|---------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|--------------------------------------|
-| 26/09/2024          | 03/10/2024      | 1.1 Creación del *System Request*<br>1.2 Redacción del análisis competitivo                                         | *System Request*<br>Análisis competitivo                                                            | Gerly Daniel Arteaga Bernal          |
-| 03/10/2024          | 10/10/2024      | 2.1 Realización del diagrama de actividad<br>2.3 Realización del modelo entidad-relación<br>2.4 Historias de usuario | Diagrama de arquitectura de sistema<br>Modelo entidad-relación<br>Diagrama de actividad             | Gerly Daniel Arteaga Bernal          |
+| 26/09/2024          | 03/10/2024      | 1.1 Creación del *System Request*<br>1.2 Redacción del análisis competitivo                                         | *System Request*<br>Acta constitutiva                                                           | Gerly Daniel Arteaga Bernal          |
+| 03/10/2024          | 10/10/2024      | 2.1 Realización del diagrama de actividad2.2 Historias de usuario | Diagrama de arquitectura de sistema<br>Diagrama de actividad             | Gerly Daniel Arteaga Bernal          |
 | 10/10/2024          | 17/10/2024      | 3.1 Diseño y análisis del prototipo de alta fidelidad                                                              | Enlace de Figma                                                                                     | Gerly Daniel Arteaga Bernal          |
-| 17/10/2024          | 24/10/2024      | 4.1 Capacitación del personal en el uso del lenguaje C#                                                            | Pruebas de finalización de curso                                                                     | Gerly Daniel Arteaga Bernal          |
+| 17/10/2024          | 24/10/2024      | 4.1 Capacitación del personal en el uso del lenguaje JS                                                            | Pruebas de finalización de curso                                                                     | Gerly Daniel Arteaga Bernal          |
 | 24/10/2024          | 31/10/2024      | 5.1 Desarrollo de la página principal                                                                              | Repositorio en GitHub con la página HTML estilizada con CSS                                          | Gerly Daniel Arteaga Bernal          |
 | 31/10/2024          | 07/11/2024      | 6.1 Implementación de la lógica del cálculo de la huella de carbono                                                | Repositorio en GitHub actualizado con el código de la lógica de cálculo de la calculadora           | Gerly Daniel Arteaga Bernal          |
 | 07/11/2024          | 14/11/2024      | 7.1 Aplicación de estilos visuales a la calculadora de huella de carbono                                           | Repositorio en GitHub actualizado con las mejoras visuales aplicadas                                | Gerly Daniel Arteaga Bernal          |
